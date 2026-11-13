@@ -1,0 +1,7 @@
+optimizer,scheduler,test_acc_pct
+Adam,None,90.55
+Adam,StepLR,90.24
+Adam,CosineAnnealingLR,90.32
+Adam,ReduceLROnPlateau,90.55
+SGD,None,90.22
+SGD,CosineAnnealingLR,91.28

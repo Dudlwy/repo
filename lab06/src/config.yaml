@@ -1,0 +1,11 @@
+experiment:
+  name: "lab06_fashion_mnist_cnn"
+  seed: 42
+  checkpoint_dir: "lab06/results/checkpoints"
+
+training:
+  batch_size: 64
+  epochs: 5
+  lr: 0.001
+  optimizer: "Adam"
+  num_workers: 2
