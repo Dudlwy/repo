@@ -1,0 +1,10 @@
+{
+  "accuracy": 0.9271,
+  "parameters": 1174090,
+  "dense_kb": 4597.79,
+  "gzip_kb": 4258.46,
+  "latency_ms": 4.2516,
+  "macs_m": 117.663,
+  "energy_kwh": null,
+  "emissions_kg": 0.02741954702138652
+}

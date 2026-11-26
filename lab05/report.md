@@ -8,6 +8,7 @@ First, we built a scalar automatic-differentiation engine by creating a Value no
 
 3. Results
 ![alt text](<results/Screenshot 2026-11-08 131033.png>)
+![alt text](results/image.png)
 4. Conclusion
 
 Building our own scalar autograd engine taught us how automatic differentiation works step by step, and we proved that our custom gradients match PyTorch and numerical checks with almost zero error.
