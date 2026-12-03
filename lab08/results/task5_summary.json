@@ -1,0 +1,68 @@
+{
+  "variants": [
+    {
+      "variant": "baseline",
+      "accuracy": 0.8967,
+      "latency_ms": 0.4525500044110231,
+      "size_kb": 814.931640625
+    },
+    {
+      "variant": "pruned",
+      "accuracy": 0.8532,
+      "latency_ms": 0.4536499982350506,
+      "size_kb": 814.888671875
+    },
+    {
+      "variant": "distilled",
+      "accuracy": 0.8992,
+      "latency_ms": 0.42729999404400587,
+      "size_kb": 814.953125
+    },
+    {
+      "variant": "dynamic_quant",
+      "accuracy": 0.8975,
+      "latency_ms": 0.5908999955863692,
+      "size_kb": 224.63671875
+    },
+    {
+      "variant": "static_quant",
+      "accuracy": 0.8949,
+      "latency_ms": 0.41619999683462083,
+      "size_kb": 213.767578125
+    },
+    {
+      "variant": "pruned+quant",
+      "accuracy": 0.8543,
+      "latency_ms": 0.5820999940624461,
+      "size_kb": 224.63671875
+    },
+    {
+      "variant": "distilled+quant",
+      "accuracy": 0.8981,
+      "latency_ms": 0.37125000380910933,
+      "size_kb": 213.767578125
+    }
+  ],
+  "deployment_recommendations": {
+    "Cloud": {
+      "budget": "memory >= 1 GB, latency <= 100 ms, size <= 500 MB",
+      "recommended_variant": "distilled",
+      "rationale": "Highest accuracy with generous memory and latency budget in cloud serving."
+    },
+    "Edge": {
+      "budget": "memory 256-1024 MB, latency <= 50 ms, size <= 50 MB",
+      "recommended_variant": "static_quant",
+      "rationale": "Static INT8 quantization lowers latency and memory footprint while keeping strong accuracy."
+    },
+    "Mobile": {
+      "budget": "memory 64-256 MB, latency <= 20 ms, size <= 10 MB",
+      "recommended_variant": "distilled+quant",
+      "rationale": "Balances low latency and compact size within mobile memory and latency limits."
+    },
+    "TinyML": {
+      "budget": "memory <= 256 KB, latency <= 10 ms, size <= 100 KB",
+      "recommended_variant": "distilled+quant",
+      "rationale": "Smallest serialized footprint and fast single-sample inference for tight budgets."
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "backend": "fbgemm",
+  "accuracy": 0.8975,
+  "size_kb": 224.63671875,
+  "size_mb": 0.21937179565429688,
+  "latency_ms": 0.8719499965081923,
+  "checkpoint": "C:\\Users\\seand\\OneDrive\\Documents\\Vistula University\\Fifth Semester Oct 2026\\Machine learning spec\\lab\\repo\\lab08\\results\\dynamic_quant_model.pt"
+}

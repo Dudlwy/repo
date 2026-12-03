@@ -1,0 +1,9 @@
+{
+  "onnx_path": "C:\\Users\\seand\\OneDrive\\Documents\\Vistula University\\Fifth Semester Oct 2026\\Machine learning spec\\lab\\repo\\lab08\\results\\model.onnx",
+  "opset_version": 17,
+  "provider": "CPUExecutionProvider",
+  "max_abs_diff": 1.9073486328125e-06,
+  "tolerance": 0.0001,
+  "matches_within_1e_4": true,
+  "onnx_runtime_latency_ms": 0.0644000101601705
+}

@@ -1,0 +1,9 @@
+{
+  "backend": "fbgemm",
+  "calibration_samples": 500,
+  "accuracy": 0.8949,
+  "size_kb": 213.767578125,
+  "size_mb": 0.2087574005126953,
+  "latency_ms": 0.45975000102771446,
+  "checkpoint": "C:\\Users\\seand\\OneDrive\\Documents\\Vistula University\\Fifth Semester Oct 2026\\Machine learning spec\\lab\\repo\\lab08\\results\\static_quant_model.pt"
+}
